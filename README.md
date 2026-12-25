@@ -1,7 +1,5 @@
 ### Hello there 👋
-University Student  
-Costa Rica Institute of Technology
-
+Just joseph :)
 
 
 <!--
